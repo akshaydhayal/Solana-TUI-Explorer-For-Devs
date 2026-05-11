@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skills": {
+    "goldrush-cli": {
+      "source": "covalenthq/goldrush-agent-skills",
+      "sourceType": "github",
+      "skillPath": "goldrush-cli/SKILL.md",
+      "computedHash": "3e224cb0e10c425b10bc70b03ff7c085a5ac94efebdeeaa22968100041fd6818"
+    },
+    "goldrush-foundational-api": {
+      "source": "covalenthq/goldrush-agent-skills",
+      "sourceType": "github",
+      "skillPath": "goldrush-foundational-api/SKILL.md",
+      "computedHash": "95a8cef9bdbaa9177b773c8544e9c8f47d5db0213a3ae168b016670a93fc1a73"
+    },
+    "goldrush-streaming-api": {
+      "source": "covalenthq/goldrush-agent-skills",
+      "sourceType": "github",
+      "skillPath": "goldrush-streaming-api/SKILL.md",
+      "computedHash": "d948d8581e32d1226fb82463135f370102d1a04ccc419d9eae326467d5e1f11c"
+    },
+    "goldrush-x402": {
+      "source": "covalenthq/goldrush-agent-skills",
+      "sourceType": "github",
+      "skillPath": "goldrush-x402/SKILL.md",
+      "computedHash": "701904cec33b0c4e47ee7def5d8579969f61dfd58b06009c733bf7e940187906"
+    }
+  }
+}
